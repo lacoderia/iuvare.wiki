@@ -5,5 +5,5 @@ User
 
 
 Invitation
-* generate_with_token(sender_mail, recipient_email, recipient_name, token)
-* send
+* send(sender_mail, recipient_email, recipient_name, token)
+* generate_with_token
