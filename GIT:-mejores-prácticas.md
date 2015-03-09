@@ -1,8 +1,8 @@
-# Flujo de trabajo
+## Flujo de trabajo
 
 Para colaborar efectivamente entre varios developers necesitamos convenciones y un flujo de trabajo. Inglés es el idioma de la programación, esperamos que todos los identificadores, comentarios y código usen inglés.
 
-# Nombrado de branches
+## Nombrado de branches
 
 Nombrar correctamente los branches nos permitirá entender que hay en ellas, ahora y en el futuro. Utilizaremos una convención con diagonales categoria/nombre, una lista sugerida de categorías:
 
