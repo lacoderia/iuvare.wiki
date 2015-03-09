@@ -2,7 +2,7 @@
 
 Para colaborar efectivamente entre varios desarrolladores necesitamos convenciones y un flujo de trabajo. Inglés es el idioma estándar en programación, así que todos los identificadores, comentarios y código se escribirá en inglés.
 
-### ¿Cómo comenzar una nueva tarea?
+**¿Cómo comenzar una nueva tarea?**
 
 1. Haz checkout de master y haz pull de master desde el remote de github. En este punto no debería haber conflictos.
 2. Crear branch de trabajo. Haz un branch utilizando la convención indicada más adelante en este documento.
