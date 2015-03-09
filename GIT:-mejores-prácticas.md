@@ -4,34 +4,26 @@ Para colaborar efectivamente entre varios developers necesitamos convenciones y 
 
 ## Nombrado de branches
 
-Nombrar correctamente los branches nos permitirá entender que hay en ellas, ahora y en el futuro. Utilizaremos una convención con diagonales categoria/nombre, una lista sugerida de categorías:
+Nombrar correctamente los branches nos permitirá entender que hay en ellos, ahora y en el futuro. Utilizaremos una convención con diagonales categoria/nombre.
 
-feature cuando aliada.mx hará algo nuevo
+### Categorías
 
-fix corregir un error en un feature existente
+* feature - desarrollos de funcionalidad nueva
+* fix - correcciones sobre un feature
+* update - actualización de un feature
+* content - actualización de contenido, estilos
+* library - actualización o inclusión de librerías, gemas, dependencias
+* refactor - refactorización
+* remove - quitar funcionalidad, contenido
 
-update para actualizar un feature existente
+### Nombres
 
-content para actualizar contenido, estilos
+Palabra descriptiva de lo que se está trabajando. Ejemplos:
 
-upgrade para actualizar librerías, gemas, dependendencias
-
-refactor idem
-
-remove al quitar features, contenido
-
-Más una palabra descriptiva separada por una diagonal. Ejemplos:
-
-feature/background-jobs
-
-fix/background-jobs-timing
-
-update/background-jobs-configuration
-
-content/faq
-
-upgrade/request-2.3
-
-refactor/aliada-finding
-
-remove/booking-on-time
+* feature/background-jobs
+* fix/background-jobs-timing
+* update/background-jobs-configuration
+* content/faq
+* library/request-2.3
+* refactor/user-search
+* remove/facebook-login
