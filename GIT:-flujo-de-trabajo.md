@@ -1,0 +1,1 @@
+Para colaborar efectivamente entre varios developers necesitamos convenciones y un flujo de trabajo. Inglés es el idioma de la programación, esperamos que todos los identificadores, comentarios y código usen inglés.
