@@ -1,8 +1,9 @@
 El proyecto tiene los siguientes servicios
 
 Request
-* get_pending
+* get_pending(user_id)
+* change_status(id, new_state_id)
 
 
 Invitation
-* send(sender_mail, recipient_email, recipient_name)
+* send_with_token(user_id, recipient_email, recipient_name)
