@@ -1,6 +1,6 @@
 ## Flujo de trabajo
 
-Para colaborar efectivamente entre varios desarrolladores necesitamos convenciones y un flujo de trabajo. Inglés es el idioma estándar en programación, así que todos los identificadores, comentarios y código se escribirá en inglés.
+Para colaborar efectivamente entre varios desarrolladores necesitamos convenciones y un flujo de trabajo. Inglés es el idioma estándar en programación, así que todos los identificadores, comentarios y código se escribirán en inglés.
 
 **¿Cómo comenzar una nueva tarea?**
 
