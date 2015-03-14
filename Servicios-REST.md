@@ -7,3 +7,6 @@ Request
 
 Invitation
 * send_with_token(user_id, recipient_email, recipient_name)
+
+User
+* get_ciclo(user_id)
