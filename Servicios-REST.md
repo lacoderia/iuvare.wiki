@@ -10,3 +10,9 @@ Invitation
 
 User
 * get_ciclo(user_id)
+
+Test
+* get_questions(id)
+
+Question
+* get_answers(id)
