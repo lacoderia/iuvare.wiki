@@ -13,6 +13,7 @@ User
 
 Test
 * get_questions(id)
+* get_test_score(id, test_id)
 
 Question
 * get_answers(id)
