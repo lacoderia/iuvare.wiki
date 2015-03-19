@@ -1,19 +1,44 @@
-El proyecto tiene los siguientes servicios
+#General
+##Response  
+The response for all services is a JSON object with the following structure:  
+- success = true or false
+- result = if success is true, this contains the result object
+- error = if success is false, this contains the error message  
+Examples:  
+    `{"success":true, "result":{}}`  
+    `{"success":false, "error": "Some error"} ` 
 
-Request
-* get_pending(user_id)
-* change_status(id, new_state_id)
+#Services  
+## Users
+###Register
+POST /users  
+_http://localhost:3000/users_  
+Registers a new user  
+**Parameters:**
+- token = a valid register token
+- user = an user object
+    - first_name (string)
+    - last_name (string)
+    - email (required, string)
+    - password (required, string)
+    - password_confirmation (required, string)
+    - xango_id (string)
+    - iuvare_id (string)
+    - sponsor_xango_id (string)
+    - sponsor_iuvare_id (string)
+    - placement_xango_id (string)
+    - placement_iuvare_id (string)  
 
+### Login  
+POST /users/sign_in  
+_http://localhost:3000/users/sign_in_  
+Logins a user  
+**Parameters:**
+- user = an user object
+    - email
+    - password  
 
-Invitation
-* send_with_token(user_id, recipient_email, recipient_name)
-
-User
-* get_ciclo(user_id)
-
-Test
-* get_questions(id)
-* get_test_score(id, test_id)
-
-Question
-* get_answers(id)
+### Logout  
+GET /logout  
+_http://localhost:3000/logout_  
+Logs out an user
