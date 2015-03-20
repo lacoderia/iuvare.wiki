@@ -11,12 +11,12 @@ Examples:
 #Services  
 ## Users
 ###Register
-POST /users  
-_http://localhost:3000/users_  
+POST /users.json  
+_http://localhost:3000/users.json_  
 Registers a new user  
 **Parameters:**
 - token = a valid register token
-- user = an user object
+- user = a user object
     - first_name (string)
     - last_name (string)
     - email (required, string)
@@ -30,15 +30,28 @@ Registers a new user
     - placement_iuvare_id (string)  
 
 ### Login  
-POST /users/sign_in  
-_http://localhost:3000/users/sign_in_  
+POST /users/sign_in.json  
+_http://localhost:3000/users/sign_in.json_  
 Logins a user  
 **Parameters:**
-- user = an user object
-    - email
-    - password  
+- user = a user object
+    - email (string)
+    - password (string)  
 
 ### Logout  
 GET /logout  
 _http://localhost:3000/logout_  
-Logs out an user
+Logs out a user  
+
+##Invitations  
+### Create  
+POST /invitations.json  
+_http://localhost:3000/invitations.json_  
+Creates an invitation  
+**Parameters:**  
+- invitation = an invitation object
+    - user_id (integer, required)
+    - recipient_name (string, required)
+    - recipient_email (string, required)  
+
+a
