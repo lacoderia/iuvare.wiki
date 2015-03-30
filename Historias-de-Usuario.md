@@ -1,8 +1,9 @@
 # 1. Como usuario, quiero registrarme e iniciar sesión  
 Reglas:
-- Se necesita una invitación (token) para realizar el registro. De lo contrario no se puede registrar el usuario
-- El token solamente es válido para un registro. Si se intenta usar para registrar a un segundo usuario, debe arrojar error
-- Se utilizará una dirección de correo como username para el registro
+- Se necesita una invitación (token) para realizar el registro. De lo contrario no se puede registrar el usuario.  
+- La invitación se envía por correo con el URL para registrase. De los query params del URL se obtiene el token.
+- El token solamente es válido para un registro. Si se intenta usar para registrar a un segundo usuario, debe arrojar error.
+- Se utilizará una dirección de correo como username para el registro.
 
 ### 1.1 Como usuario registrado, quiero enviar invitaciones a mis socios para registrarse
 Reglas:
