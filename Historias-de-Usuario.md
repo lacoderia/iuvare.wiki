@@ -12,10 +12,12 @@ Reglas:
 ### 1.2 Como usuario no registrado, quiero solicitar acceso a registrarme
 Reglas:
 - Si no ha recibido una invitación para registrase, un usuario puede solicitar una invitación a un usuario administrador
+- El usuario elige a quien enviar la solicitud. Lo elige de una lista de usuarios administradores
 
 ### 1.3 Como administrador, quiero responder a solicitudes de registro de usuarios no registrados
 Reglas:
-- El usuario administrador ve la lista de solicitudes y puede enviar invitaciones (con token) a esos usuarios
+- El usuario administrador ve la lista de solicitudes y les da respuesta   
+- Al aceptar una solicitud, se crea una invitación (con token) y se le envía al usuario por correo  
 
 # 2. Como usuario, quiero visualizar mi red y ciclo
 Reglas:
