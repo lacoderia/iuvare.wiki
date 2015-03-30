@@ -15,7 +15,7 @@ POST /users.json
 _http://localhost:3000/users.json_  
 Registers a new user  
 **Parameters:**
-- token = a valid register token
+- token = a valid register token (obtained from query param)
 - user = a user object
     - first_name (string)
     - last_name (string)
