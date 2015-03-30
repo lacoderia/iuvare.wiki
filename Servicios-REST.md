@@ -59,4 +59,28 @@ Creates an invitation
     - recipient_name (string, required)
     - recipient_email (string, required)  
 
-a
+###Requests  
+## Create  
+POST /requests.json  
+_http://localhost:3000/requests.json_  
+Creates a request  
+**Parameters:**  
+- request = a request object  
+  - user_id (integer, required)  
+  - source_name (string, required)  
+  - source_email (string, required)  
+  - source_text (string, optional)  
+  
+## Accept
+POST /requests/ID/accept.json  
+_http://localhost:3000/requests/ID/accept.json_  
+Accepts a request  
+**Parameters:**  
+- ID = request's id  
+ 
+## Reject
+POST /requests/ID/reject.json  
+_http://localhost:3000/requests/ID/reject.json_  
+Rejects a request  
+**Parameters:**  
+- ID = request's id  
