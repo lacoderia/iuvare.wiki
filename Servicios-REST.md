@@ -59,8 +59,8 @@ Creates an invitation
     - recipient_name (string, required)
     - recipient_email (string, required)  
 
-###Requests  
-## Create  
+##Requests  
+### Create  
 POST /requests.json  
 _http://localhost:3000/requests.json_  
 Creates a request  
@@ -71,7 +71,7 @@ Creates a request
   - source_email (string, required)  
   - source_text (string, optional)  
   
-## Accept
+### Accept
 POST /requests/ID/accept.json  
 _http://localhost:3000/requests/ID/accept.json_  
 Accepts a request  
