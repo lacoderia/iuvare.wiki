@@ -43,6 +43,11 @@ GET /logout
 _http://localhost:3000/logout_  
 Logs out a user  
 
+### Session  
+GET /session.json  
+_http://localhost:3000/session.json_  
+Obtains the logged user's session, if there's any.  
+
 ##Invitations  
 ### Create  
 POST /invitations.json  
