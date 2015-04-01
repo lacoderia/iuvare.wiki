@@ -23,6 +23,10 @@ Reglas:
 Reglas:
 - El "home" al ingresar a la plataforma es mostrar esta información
 - Se muestran los socios que tienes en tu red
+- Utilizar la colocación como filtro de los socios  
+
+Dudas:  
+- ¿Qué pasa con los socios que se obtienen por el ciclo de downlines?  
 
 # 3. Como usuario, quiero definir mis metas
 Reglas:
