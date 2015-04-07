@@ -9,6 +9,25 @@ Examples:
     `{"success":false, "error": "Some error"} ` 
 
 #Services  
+## Authentication  
+### Login  
+POST /users/sign_in.json  
+_http://localhost:3000/users/sign_in.json_  
+Logins a user  
+**Parameters:**
+- user = a user object
+    - email (string)
+    - password (string)  
+
+### Logout  
+GET /logout  
+_http://localhost:3000/logout_  
+Logs out a user  
+### Session  
+GET /session.json  
+_http://localhost:3000/session.json_  
+Obtains the logged user's session, if there's any  
+
 ## Users
 ###Register
 POST /users.json  
@@ -28,25 +47,6 @@ Registers a new user
     - sponsor_iuvare_id (string)
     - placement_xango_id (string)
     - placement_iuvare_id (string)  
-
-### Login  
-POST /users/sign_in.json  
-_http://localhost:3000/users/sign_in.json_  
-Logins a user  
-**Parameters:**
-- user = a user object
-    - email (string)
-    - password (string)  
-
-### Logout  
-GET /logout  
-_http://localhost:3000/logout_  
-Logs out a user  
-
-### Session  
-GET /session.json  
-_http://localhost:3000/session.json_  
-Obtains the logged user's session, if there's any.  
 
 ##Invitations  
 ### Create  
@@ -78,9 +78,23 @@ Accepts a request
 **Parameters:**  
 - ID = request's id  
  
-## Reject
+### Reject
 POST /requests/ID/reject.json  
 _http://localhost:3000/requests/ID/reject.json_  
 Rejects a request  
 **Parameters:**  
 - ID = request's id  
+
+## Downlines (Network)  
+### All  
+GET /downline/all.json  
+_http://localhost:3000/downlines/all.json_  
+Gets all the logged user's downlines (whole network)  
+Returns an array with downlines. Each downline is a user object  
+
+### Cycle
+GET /downline/cycle.json  
+_http://localhost:3000/downlines/cycle.json_  
+Gets the logged user's cycle downlines  
+Returns an array with downlines. Each downline is a user object    
+
