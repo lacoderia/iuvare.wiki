@@ -34,6 +34,7 @@ Obtains the logged user's session, if there's any
 POST /users/password.json
 _http://localhost:3000/users/password.json_
 Sends the request for password recovery 
+
 **Parameters:**
 - utf8 = with value "V" (string)
 - user = a user object
@@ -42,7 +43,8 @@ Sends the request for password recovery
 ### Password change
 PUT /users/password.json
 _http://localhost:3000/users/password.json_
-Changes the password
+Changes the password   
+
 **Parameters:**
 - utf8 = with value "V" (string)
 - user = a user object
