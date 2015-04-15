@@ -29,6 +29,26 @@ _http://localhost:3000/session.json_
 Obtains the logged user's session, if there's any  
 
 ## Users
+
+
+Cambiar contraseña
+	[PUT] /users/password.json
+	params:
+	utf8: con el valor "V"
+user:
+	reset_password_token: el token de usuario para cambiar password
+	password: el nuevo password
+	password_confirmation: el password confirmado
+
+regresa ‘success’: true si se cambió la contraseña o false si hubo error
+ej:
+{"utf8":"V", "user":{"reset_password_token":"XXXXXX", "password":"hola", "password_confirmation":"hola"}}
+ /users/password.json => {"success":true}
+
+###
+
+###
+
 ###Register
 POST /users.json  
 _http://localhost:3000/users.json_  
