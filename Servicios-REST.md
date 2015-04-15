@@ -30,22 +30,20 @@ Obtains the logged user's session, if there's any
 
 ## Users
 
-### Password recovery
-POST /users/password.json
-_http://localhost:3000/users/password.json_
-Sends the request for password recovery 
-
-**Parameters:**
+### Password recovery  
+POST /users/password.json  
+_http://localhost:3000/users/password.json_  
+Sends the request for password recovery  
+**Parameters:**  
 - utf8 = with value "V" (string)
 - user = a user object
     - email (string)
 
-### Password change
-PUT /users/password.json
-_http://localhost:3000/users/password.json_
-Changes the password   
-
-**Parameters:**
+### Password change  
+PUT /users/password.json  
+_http://localhost:3000/users/password.json_  
+Changes the password  
+**Parameters:**  
 - utf8 = with value "V" (string)
 - user = a user object
     - reset_password_token (string)
