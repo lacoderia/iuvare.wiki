@@ -30,24 +30,25 @@ Obtains the logged user's session, if there's any
 
 ## Users
 
+### Password recovery
+POST /users/password.json
+_http://localhost:3000/users/password.json_
+Sends the request for password recovery 
+**Parameters:**
+- utf8 = with value "V" (string)
+- user = a user object
+    - email (string)
 
-Cambiar contraseña
-	[PUT] /users/password.json
-	params:
-	utf8: con el valor "V"
-user:
-	reset_password_token: el token de usuario para cambiar password
-	password: el nuevo password
-	password_confirmation: el password confirmado
-
-regresa ‘success’: true si se cambió la contraseña o false si hubo error
-ej:
-{"utf8":"V", "user":{"reset_password_token":"XXXXXX", "password":"hola", "password_confirmation":"hola"}}
- /users/password.json => {"success":true}
-
-###
-
-###
+### Password change
+PUT /users/password.json
+_http://localhost:3000/users/password.json_
+Changes the password
+**Parameters:**
+- utf8 = with value "V" (string)
+- user = a user object
+    - reset_password_token (string)
+    - password (string)
+    - password_confirmation (string)
 
 ###Register
 POST /users.json  
