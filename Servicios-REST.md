@@ -119,3 +119,35 @@ _http://localhost:3000/downlines/cycle.json_
 Gets the logged user's cycle downlines  
 Returns an array with downlines. Each downline is a user object    
 
+## Goals
+### Create  
+POST /goals.json  
+_http://localhost:3000/goals.json_  
+Creates a goal  
+  
+  GOAL TYPES =
+    ['be', 'que quiero ser'],
+    ['do', 'que quiero hacer'],
+    ['have', 'que quiero tener'],
+    ['travel', 'a donde quiero viajar'],
+    ['share', 'que quiero compartir'],
+    ['worry_not', 'de que no me quiero preocupar'],
+   
+**Parameters:**  
+- goal = a goal object  
+  - dream (text, required)  
+  - goal (text, required)  
+  - date (string in the format 'YYYY-MM-DD', required)  
+  - user_id (integer, required)  
+  - goal_type (string, required)
+
+### Password change  
+PUT /users/password.json  
+_http://localhost:3000/users/password.json_  
+Changes the password  
+**Parameters:**  
+- utf8 = with value "V" (string)
+- user = a user object
+    - reset_password_token (string)
+    - password (string)
+    - password_confirmation (string)
