@@ -141,13 +141,14 @@ Creates a goal
   - user_id (integer, required)  
   - goal_type (string, required)
 
-### Password change  
-PUT /users/password.json  
-_http://localhost:3000/users/password.json_  
-Changes the password  
+### Update  
+PUT /goals.json  
+_http://localhost:3000/goals.json_  
+Updates a goal. It will only update the parameters sent.   
 **Parameters:**  
-- utf8 = with value "V" (string)
-- user = a user object
-    - reset_password_token (string)
-    - password (string)
-    - password_confirmation (string)
+- goal = a goal object  
+  - dream (text, optional)  
+  - goal (text, optional)  
+  - date (string in the format 'YYYY-MM-DD', optional)  
+  - user_id (integer, required)  
+  - goal_type (string, optional)
