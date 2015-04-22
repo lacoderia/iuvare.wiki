@@ -120,6 +120,13 @@ Gets the logged user's cycle downlines
 Returns an array with downlines. Each downline is a user object    
 
 ## Goals
+### Obtain by user  
+GET /goals/by_user.json
+_http://localhost:3000/goals/by_user.json?user_id=ID_  
+Gets goals by user ID
+**Parameters:**  
+- user_id
+
 ### Create  
 POST /goals.json  
 _http://localhost:3000/goals.json_  
