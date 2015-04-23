@@ -69,6 +69,31 @@ Registers a new user
     - placement_xango_id (string)
     - placement_iuvare_id (string)  
 
+##Tests  
+### Get 
+POST/GET /tests/by_code.json  
+_http://localhost:3000/tests/by_code.json_  
+Test with questions and answers  
+
+ CODES = ['color', 'module_1', 'module_2', 'module_3', 'basics']
+
+**Parameters:**
+- code (string, required)  
+**Result data structure**
+- test object
+    - id (integer)  
+    - name (string)  
+    - test_type (string)  
+    - code (string)  
+    - questions (question object array)  
+        - id (integer)  
+        - test_id (integer)  
+        - text (string)  
+        - answers (answer object array)  
+            - id (integer)  
+            - question_id (integer)  
+            - text (string)  
+
 ##Invitations  
 ### Create  
 POST /invitations.json  
@@ -138,7 +163,7 @@ Creates a goal
     ['have', 'que quiero tener'],
     ['travel', 'a donde quiero viajar'],
     ['share', 'que quiero compartir'],
-    ['worry_not', 'de que no me quiero preocupar'],
+    ['worry_not', 'de que no me quiero preocupar']
    
 **Parameters:**  
 - goal = a goal object  
