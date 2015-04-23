@@ -94,6 +94,25 @@ Test with questions and answers
             - question_id (integer)  
             - text (string)  
 
+## Grade
+POST /test_scores/grade_test.json  
+_http://localhost:3000/tests/by_code.json_  
+Grade test answers  
+
+**Parameters:**
+- user_id (integer, required)  
+- test_code (string, required)  
+- answers (answer object array, required)
+    - id (integer, required)
+**Result data structure**
+- test_scores (test_score object array)
+  (One result for correct_incorrect test_type, multiple results for percentage test_type)    
+    - id (integer)  
+    - user_id (integer)
+    - test_id (integer)  
+    - score (float - percentage)  
+    - description (string)
+
 ##Invitations  
 ### Create  
 POST /invitations.json  
