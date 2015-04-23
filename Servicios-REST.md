@@ -79,7 +79,8 @@ Test with questions and answers
 
 **Parameters:**
 - code (string, required)  
-**Result data structure**
+
+**Result data structure:**  
 - test object
     - id (integer)  
     - name (string)  
@@ -104,7 +105,8 @@ Grade test answers
 - test_code (string, required)  
 - answers (answer object array, required)
     - id (integer, required)  
-**Result data structure**
+  
+**Result data structure:**  
 - test_scores (test_score object array)
   (One result for correct_incorrect test_type, multiple results for percentage test_type)    
     - id (integer)  
@@ -120,7 +122,8 @@ Gets test results for user
 
 **Parameters:**
 - user_id (integer, required)  
-**Result data structure**
+
+**Result data structure:**  
 - tests (test object array)
     - id (integer)  
     - name (string)  
