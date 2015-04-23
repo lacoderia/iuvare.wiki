@@ -94,7 +94,7 @@ Test with questions and answers
             - question_id (integer)  
             - text (string)  
 
-## Grade
+### Grade
 POST /test_scores/grade_test.json  
 _http://localhost:3000/tests/by_code.json_  
 Grade test answers  
