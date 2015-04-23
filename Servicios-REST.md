@@ -216,9 +216,10 @@ Creates a goal
 
 ### Update  
 PUT /goals.json  
-_http://localhost:3000/goals.json_  
+_http://localhost:3000/goals/id.json_  
 Updates a goal. It will only update the parameters sent.   
 **Parameters:**  
+- id = the goal id  
 - goal = a goal object  
   - dream (text, optional)  
   - goal (text, optional)  
