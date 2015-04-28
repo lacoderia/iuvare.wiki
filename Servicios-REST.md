@@ -115,7 +115,28 @@ Grade test answers
     - score (float - percentage)  
     - description (string)  
 
-### Get Results
+### Get Results by code and user
+GET/POST /tests/by_code_and_user.json  
+_http://localhost:3000/tests/by_code_and_user.json_  
+Gets test results for user and test_code
+
+**Parameters:**
+- user_id (integer, required)  
+- test_code (string, required)
+
+**Result data structure:**  
+- test object
+    - id (integer)  
+    - name (string)  
+    - test_type (string)  
+    - code (string)
+    - test_scores  (test_score object array)
+        - id (integer)  
+        - user_id (integer)
+        - score (float - percentage)  
+        - description (string) 
+
+### Get Results by user
 GET /tests/by_user.json  
 _http://localhost:3000/tests/by_user.json_  
 Gets test results for user
