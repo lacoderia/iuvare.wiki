@@ -97,7 +97,7 @@ Test with questions and answers
 
 ### Grade
 POST /test_scores/grade_test.json  
-_http://localhost:3000/tests/by_code.json_  
+_http://localhost:3000/tests/grade_test.json_  
 Grade test answers  
 
 **Parameters:**
