@@ -69,8 +69,63 @@ Registers a new user
     - placement_xango_id (string)
     - placement_iuvare_id (string)  
 
+##Assets  
+### Get by asset_type  
+GET /assets/by_asset_type.json  
+_http://localhost:3000/assets/by_asset_type.json_  
+Gets all the assets by asset_type  
+
+ ASSET_TYPES = ['audio', 'seminar', 'convention', 'training', 'document']  
+
+**Parameters:**  
+- asset_type (string, required)  
+
+**Result data structure:**  
+- assets (asset object array)  
+    - id (integer)  
+    - title (string)  
+    - description (string)  
+    - author (string)  
+    - source (string)  
+    - purchasable (boolean)  
+    - price (float)  
+    - asset_type (string)  
+    - test object  
+      (if asset has associated a test, null otherwise)  
+        - id (integer)  
+        - name (string)  
+        - test_type (string)  
+
+
+### Get by keyword and asset_type  
+GET /assets/by_keyword_and_asset_type.json  
+_http://localhost:3000/assets/by_keyword_and_asset_type.json_  
+Gets all the assets by asset_type and keyword, that will be used to search in the asset's fields: description, title, and author  
+
+ ASSET_TYPES = ['audio', 'seminar', 'convention', 'training', 'document']  
+
+**Parameters:**
+- asset_type (string, required)  
+- keyword (string, required)  
+
+**Result data structure:**  
+- assets (asset object array)  
+    - id (integer)  
+    - title (string)  
+    - description (string)  
+    - author (string)  
+    - source (string)  
+    - purchasable (boolean)  
+    - price (float)  
+    - asset_type (string)  
+    - test object  
+      (if asset has associated a test, null otherwise)  
+        - id (integer)  
+        - name (string)  
+        - test_type (string)  
+
 ##Tests  
-### Get 
+### Get  
 POST/GET /tests/by_code.json  
 _http://localhost:3000/tests/by_code.json_  
 Test with questions and answers  
