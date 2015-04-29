@@ -30,6 +30,30 @@ Obtains the logged user's session, if there's any
 
 ## Users
 
+### Get by xango id  
+GET /users/by_xango_id.json  
+_http://localhost:3000/users/password.json_  
+Gets a user by xango_id  
+**Parameters:**  
+- xango_id (string, required)
+
+**Result data structure:**  
+- user object
+    - id (integer)  
+    - first_name (string)  
+    - last_name (string)  
+    - email (required, string)  
+    - xango_id (string)  
+    - iuvare_id (string)  
+    - sponsor_xango_id (string)  
+    - sponsor_iuvare_id (string)  
+    - placement_xango_id (string)  
+    - placement_iuvare_id (string)  
+    - active (boolean)
+    - payment_expiration (datetime)
+    - xango_rank (string)   
+
+
 ### Password recovery  
 POST /users/password.json  
 _http://localhost:3000/users/password.json_  
