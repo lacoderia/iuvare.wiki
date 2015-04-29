@@ -32,7 +32,7 @@ Obtains the logged user's session, if there's any
 
 ### Get by xango id  
 GET /users/by_xango_id.json  
-_http://localhost:3000/users/password.json_  
+_http://localhost:3000/users/by_xango_id.json_  
 Gets a user by xango_id  
 **Parameters:**  
 - xango_id (string, required)
