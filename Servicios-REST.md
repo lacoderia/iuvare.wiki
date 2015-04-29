@@ -107,13 +107,17 @@ Grade test answers
     - id (integer, required)  
   
 **Result data structure:**  
-- test_scores (test_score object array)
-  (One result for correct_incorrect test_type, multiple results for percentage test_type)    
+- test object
     - id (integer)  
-    - user_id (integer)
-    - test_id (integer)  
-    - score (float - percentage)  
-    - description (string)  
+    - name (string)  
+    - test_type (string)  
+    - code (string)
+    - test_scores  (test_score object array)
+    (One result for correct_incorrect test_type, multiple results for percentage test_type)    
+        - id (integer)  
+        - user_id (integer)
+        - score (float - percentage)  
+        - description (string)  
 
 ### Get Results by code and user
 GET/POST /tests/by_code_and_user.json  
