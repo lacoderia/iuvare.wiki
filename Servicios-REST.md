@@ -121,7 +121,7 @@ Updates a contact
     - email (string)  
     - phone (string)  
     - description (string)  
-    - status (string, possible status to update: 'ruled_out' and 'registered' after watching video event)  
+    - status (string, possible status to update: 'ruled_out' and 'registered' when the contact has status: 'to_close')  
 
 ### Delete contact  
 DELETE /contacts/ID.json  
