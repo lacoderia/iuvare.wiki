@@ -89,9 +89,8 @@ Registers a new user
     - xango_id (string)
     - iuvare_id (string)
     - sponsor_xango_id (string)
-    - sponsor_iuvare_id (string)
     - placement_xango_id (string)
-    - placement_iuvare_id (string)  
+    - upline_id (integer)  
 
 ##Assets  
 ### Get by asset_type  
@@ -288,6 +287,15 @@ GET /downline/cycle.json
 _http://localhost:3000/downlines/cycle.json_  
 Gets the logged user's cycle downlines  
 Returns an array with downlines. Each downline is a user object    
+
+### Change Position  
+POST /downline/change_position.json
+_http://localhost:3000/downlines/change_position.json_  
+Changes a downline's position  
+**Parameters:**  
+- downline_id = the downline's ID (integer)  
+- position = downline´s new position. Values allowed: 1 to 4 (integer)  
+Returns the updated downline object  
 
 ## Goals
 ### Obtain by user  
