@@ -92,6 +92,70 @@ Registers a new user
     - placement_xango_id (string)
     - upline_id (integer)  
 
+##Contacts  
+
+### Create  
+POST /contacts.json  
+_http://localhost:3000/contacts.json_  
+Creates a contact  
+
+**Parameters:**  
+- contact = a contact object
+    - user_id (integer, required)  
+    - name (string, required)  
+    - email (string, required)  
+    - phone (string, required)  
+    - description (string, required)  
+
+(initial status assigned implicitly: 'to_invite')  
+
+### Update contact  
+PUT /contacts/ID.json  
+_http://localhost:3000/contacts/ID.json_  
+Updates a contact  
+
+**Parameters:**  
+- contact = a contact object
+    - user_id (integer)  
+    - name (string)  
+    - email (string)  
+    - phone (string)  
+    - description (string)  
+    - status (string, possible status to update: 'ruled_out' and 'registered' after watching video event)  
+
+### Delete contact  
+DELETE /contacts/ID.json  
+_http://localhost:3000/contacts/ID.json_  
+Deletes contact  
+
+This one returns only a status 204, with no body and response object.  
+
+### Get contact transitions  
+GET /contacts/transitions.json  
+_http://localhost:3000/contacts/transitions.json_  
+Gets the valid transitions status  
+
+**Result data structure:**  
+{"transitions":{"to_invite":{"previous":null,"next":["contacted"]},"contacted":{"previous":["to_invite"],"next":["to_close"]},"to_close":{"previous":["contacted"],"next":["ruled_out","registered"]},"ruled_out":{"previous":["to_close"],"next":null},"registered":{"previous":["to_close"],"next":null}}}   
+
+### Get contacts by user  
+GET /contacts/by_user.json  
+_http://localhost:3000/contacts/by_user.json_  
+Gets all the contacts per user  
+
+**Parameters:**  
+- user_id (integer, required)  
+
+**Result data structure:**  
+- contacts (contact object array)  
+    - id (integer)  
+    - user_id (integer)  
+    - name (string)  
+    - email (string)  
+    - phone (string)  
+    - description (string)  
+    - status (string)  
+
 ##Assets  
 ### Get by asset_type  
 GET /assets/by_asset_type.json  
@@ -328,7 +392,7 @@ Creates a goal
   - goal_type (string, required)
 
 ### Update  
-PUT /goals.json  
+PUT /goals/ID.json  
 _http://localhost:3000/goals/id.json_  
 Updates a goal. It will only update the parameters sent.   
 **Parameters:**  
