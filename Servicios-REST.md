@@ -295,6 +295,7 @@ Changes a downline's position
 **Parameters:**  
 - downline_id = the downline's ID (integer)  
 - position = downline´s new position. Values allowed: 1 to 4 (integer)  
+     
 Returns the updated downline object  
 
 ## Goals
