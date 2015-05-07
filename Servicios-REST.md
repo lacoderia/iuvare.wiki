@@ -285,7 +285,27 @@ Service to know if the video can be played or not
 
 ### Finish watching video
 GET /plans/ID/finish_video.json  
+_http://localhost:3000/plans/ID/finish_video.json_  
+Service to call when the user finishes watching the video  
 
+**Parameters:**  
+- id (integer, required)  
+
+**Result data structure:**  
+- plan object
+    - id (integer)  
+    - asset_id (integer)  
+    - token (integer)  
+    - expiration (datetime)  
+    - description (integer)  
+    - contact object
+        - id (integer)  
+        - user_id (integer)  
+        - name (string)  
+        - email (string)  
+        - phone (string)  
+        - description (string)  
+        - status (string)  
 
 ##Tests  
 ### Get  
