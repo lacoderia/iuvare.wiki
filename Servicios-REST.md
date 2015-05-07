@@ -211,6 +211,82 @@ Gets all the assets by asset_type and keyword, that will be used to search in th
         - name (string)  
         - test_type (string)  
 
+##Plans  
+
+### Send video
+GET /plans/send_video.json  
+_http://localhost:3000/plans/send_video.json_  
+Sends a video to a contact in the user's contact list  
+
+**Parameters:**  
+- contact_id (integer, required)  
+- user_id (integer, required)  
+- asset_id (integer, required)  
+
+**Result data structure:**  
+- plan object
+    - id (integer)  
+    - asset_id (integer)  
+    - token (integer)  
+    - expiration (datetime)  
+    - description (integer)  
+    - contact object
+        - id (integer)  
+        - user_id (integer)  
+        - name (string)  
+        - email (string)  
+        - phone (string)  
+        - description (string)  
+        - status (string)  
+
+### Can watch video
+GET /plans/watch_video.json   
+_http://localhost:3000/plans/watch_video.json_  
+Service to know if the video can be played or not  
+
+**Parameters:**  
+- token (string, required)  
+
+**Result data structure:**  
+- plan object
+    - id (integer)  
+    - token (integer)  
+    - expiration (datetime)  
+    - description (integer)  
+    - contact object
+        - id (integer)  
+        - user_id (integer)  
+        - name (string)  
+        - email (string)  
+        - phone (string)  
+        - description (string)  
+        - status (string)  
+    - asset object
+        - id (integer)  
+        - title (string)  
+        - description (string)  
+        - author (string)  
+        - source (string)  
+        - purchasable (boolean)  
+        - price (float)  
+        - asset_type (string)  
+        - test object  
+            - id (integer)  
+            - name (string)  
+            - test_type (string)  
+            - questions (question object array)  
+                - id (integer)  
+                - test_id (integer)  
+                - text (string)  
+                - answers (answer object array)  
+                    - id (integer)  
+                    - question_id (integer)  
+                    - text (string)  
+
+### Finish watching video
+GET /plans/ID/finish_video.json  
+
+
 ##Tests  
 ### Get  
 POST/GET /tests/by_code.json  
