@@ -214,7 +214,7 @@ Gets all the assets by asset_type and keyword, that will be used to search in th
 ##Plans  
 
 ### Send video
-GET /plans/send_video.json  
+POST /plans/send_video.json  
 _http://localhost:3000/plans/send_video.json_  
 Sends a video to a contact in the user's contact list  
 
