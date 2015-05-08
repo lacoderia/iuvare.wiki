@@ -450,10 +450,11 @@ Returns an array with downlines. Each downline is a user object
 
 ### Change Position  
 POST /downline/change_position.json
-_http://localhost:3000/downlines/change_position.json_  
+_http://localhost:3000/downlines/ID/change_position.json_  
 Changes a downline's position  
-**Parameters:**  
-- downline_id = the downline's ID (integer)  
+**URL Parameters:**  
+- ID = the downline's ID  
+**Body Parameters:**  
 - position = downline´s new position. Values allowed: 1 to 4 (integer)  
      
 Returns the updated downline object  
