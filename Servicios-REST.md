@@ -240,7 +240,7 @@ Sends a video to a contact in the user's contact list
         - status (string)  
 
 ### Can watch video
-GET /plans/watch_video.json   
+POST /plans/watch_video.json   
 _http://localhost:3000/plans/watch_video.json_  
 Service to know if the video can be played or not  
 
