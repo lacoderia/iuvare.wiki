@@ -309,8 +309,8 @@ Service to call when the user finishes watching the video
 
 ##Tests  
 ### Get  
-POST/GET /tests/by_code.json  
-_http://localhost:3000/tests/by_code.json_  
+GET /tests/by_code.json  
+_http://localhost:3000/tests/by_code.json?code=CODE_  
 Test with questions and answers  
 
  CODES = ['color', 'module_1', 'module_2', 'module_3', 'basics']
@@ -358,8 +358,8 @@ Grade test answers
         - description (string)  
 
 ### Get Results by code and user
-GET/POST /tests/by_code_and_user.json  
-_http://localhost:3000/tests/by_code_and_user.json_  
+GET /tests/by_code_and_user.json  
+_http://localhost:3000/tests/by_code_and_user.json?user_id=USER_ID&test_code=TEST_CODE_  
 Gets test results for user and test_code
 
 **Parameters:**
@@ -380,7 +380,7 @@ Gets test results for user and test_code
 
 ### Get Results by user
 GET /tests/by_user.json  
-_http://localhost:3000/tests/by_user.json_  
+_http://localhost:3000/tests/by_user.json?user_id=USER_ID_  
 Gets test results for user
 
 **Parameters:**
