@@ -504,5 +504,7 @@ Updates a goal. It will only update the parameters sent.
 
 # Offices
 GET /offices/by_name.json
+
 http://localhost:3000/offices/by_name.json
+
 Obtains all the offices ordered by name
