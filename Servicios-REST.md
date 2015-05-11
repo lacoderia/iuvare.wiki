@@ -500,3 +500,9 @@ Updates a goal. It will only update the parameters sent.
   - date (string in the format 'YYYY-MM-DD', optional)  
   - user_id (integer, required)  
   - goal_type (string, optional)
+
+
+# Offices
+GET /offices/by_name.json
+http://localhost:3000/offices/by_name.json
+Obtains all the offices ordered by name
