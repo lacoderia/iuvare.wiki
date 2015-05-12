@@ -155,6 +155,11 @@ Gets all the contacts per user
     - phone (string)  
     - description (string)  
     - status (string)  
+    - test_score object  (if the contact has completed the 'multiple' test_type test)
+        - id (integer)  
+        - user_id (integer)  
+        - score (float - percentage)  
+        - description (string)  
 
 ##Assets  
 ### Get by asset_type  
@@ -343,6 +348,7 @@ Grade test answers
 - test_code (string, required)  
 - answers (answer object array, required)
     - id (integer, required)  
+- contact_id (integer, optional - required IF grading 'multiple' test_type)  
   
 **Result data structure:**  
 - test object
