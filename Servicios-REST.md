@@ -384,6 +384,7 @@ Gets test results for user and test_code
         - user_id (integer)
         - score (float - percentage)  
         - description (string) 
+        - description_spanish (string)  
 
 ### Get Results by user
 GET /tests/by_user.json  
@@ -404,6 +405,7 @@ Gets test results for user
         - user_id (integer)
         - score (float - percentage)  
         - description (string)  
+        - description_spanish (string)  
 
 ##Invitations  
 ### Create  
