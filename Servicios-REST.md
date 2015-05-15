@@ -27,7 +27,7 @@ Logs out a user
 GET /session.json  
 _http://localhost:3000/session.json_  
 Obtains the logged user's session, if there's any  
-
+UPDATE: It now includes __test_scores__ and __downline_count__ properties  
 ## Users
 
 ### Get by xango id  
@@ -448,6 +448,7 @@ GET /downline/all.json
 _http://localhost:3000/downlines/all.json_  
 Gets all the logged user's downlines (whole network)  
 Returns an array with downlines. Each downline is a user object  
+UPDATE: Each downline now includes __test_scores__ and __downline_count__ properties  
 
 ### Cycle
 GET /downline/cycle.json  
