@@ -92,6 +92,48 @@ Registers a new user
     - placement_xango_id (string)
     - upline_id (integer)  
 
+## Collages  
+
+### Create by user_id  
+POST /collage_images/create_by_user_id.json
+_http://localhost:3000/collage_images/create_by_user_id.json_  
+Creates a collage picture  
+
+**Parameters:**  
+  - user_id (integer, required)  
+  - picture (picture 'image type', required)  
+  - order (integer, required)   
+
+**Result data structure:**  
+  - collage_image object
+    - id (integer)
+    - picture (string url)
+    - order (integer)
+
+### Get collages by user_id  
+GET /collages/by_user.json?user_id=ID
+_http://localhost:3000/collages/by_user.json?user_id=ID_  
+Gets the user's collage  
+
+**Result data structure:**  
+  - collages (collage object array)  
+  (at this time, it only contains one collage object)
+    - id (integer)  
+    - user_id (integer)  
+    - name (string)  
+    - order (integer)
+    - collage_images (collage_image object array)
+      - id (integer)
+      - picture (string url)
+      - order (integer)  
+
+### Delete collage_image  
+DELETE /collage_images/ID.json  
+_http://localhost:3000/collage_images/ID.json_  
+Deletes collage_image  
+
+This one returns only a status 204, with no body and response object.  
+
 ##Contacts  
 
 ### Create  
