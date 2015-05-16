@@ -116,8 +116,7 @@ _http://localhost:3000/collages/by_user.json?user_id=ID_
 Gets the user's collage  
 
 **Result data structure:**  
-  - collages (collage object array)  
-  (at this time, it only contains one collage object)
+  - collages (collage object array) At this time, it only contains one collage object.
     - id (integer)  
     - user_id (integer)  
     - name (string)  
