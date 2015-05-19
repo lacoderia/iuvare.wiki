@@ -168,6 +168,21 @@ Deletes collage_image
 
 This one returns only a status 204, with no body and response object.  
 
+##Events  
+
+## Get current
+GET /events/current.json  
+_http://localhost:3000/events/current.json_  
+Gets the current's month event, nil if there's no event for this month  
+
+**Result data structure:**  
+- event object
+    - title (string)  
+    - date (datetime)  
+    - description (string)  
+    - picture (url string)  
+
+
 ##Contacts  
 
 ### Create  
