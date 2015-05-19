@@ -62,34 +62,31 @@ Updates user's attributes
 - user = a user object
     - first_name (string)
     - last_name (string)
-    - last_name (string)
-    - last_name (string)
-    - last_name (string)
- params.require(:user).permit(:first_name, :last_name, :email, :xango_id, :iuvare_id, :sponsor_xango_id, :placement_xango_id, :active, :payment_expiration, :xango_rank, :upline_id, :picture, :password , :password_confirmation)
-
+    - email (string)
+    - xango_id (string)
+    - iuvare_id (string)
+    - sponsor_xango_id (string)
+    - placement_xango_id (string)
+    - picture (image type)
+    - password (string)
+    - password_confirmation (string)
 
 
 **Result data structure:**  
-- user object
-    - id (integer)  
+- user object  
     - first_name (string)  
     - last_name (string)  
-
-"result"=>
-  {"id"=>2,
-   "first_name"=>"Arturo",
-   "last_name"=>"User",
-   "email"=>"user-2@iuvare.mx",
-   "xango_id"=>"12066412",
-   "iuvare_id"=>nil,
-   "sponsor_xango_id"=>nil,
-   "sponsor_iuvare_id"=>nil,
-   "placement_xango_id"=>nil,
-   "placement_iuvare_id"=>nil,
-   "active"=>true,
-   "payment_expiration"=>nil,
-   "xango_rank"=>nil,
-   "picture"=>"/system/users/pictures/000/000/002/original/moto.jpg?1432052312"}}
+    - email (string)  
+    - xango_id (string)  
+    - iuvare_id (string)  
+    - sponsor_xango_id (string)  
+    - sponsor_iuvare_id (string)  
+    - placement_xango_id (string)  
+    - placement_iuvare_id (string)  
+    - active (boolean)  
+    - payment_expiration (datetime)  
+    - xango_rank (string)  
+    - picture (url)  
 
 
 ### Password recovery  
