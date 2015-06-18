@@ -27,7 +27,19 @@ Logs out a user
 GET /session.json  
 _http://localhost:3000/session.json_  
 Obtains the logged user's session, if there's any  
-UPDATE: It now includes _test_scores_ and _downline_count_ properties  
+UPDATE: It now includes _test_scores_, _downline_count_ properties and _access_level_ object  
+**Result data structure:**  
+- user object  
+- test_scores (object array)  
+- downline_count  (integer)
+- access_level object  
+    - valid account (boolean)  
+    - message (string)  
+    - payment_options object  
+        - item_name (string)  
+        - custom (string)  
+        - amount (integer)  
+
 ## Users
 
 ### Get by xango id  
