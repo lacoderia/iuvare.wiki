@@ -100,6 +100,18 @@ Updates user's attributes
     - xango_rank (string)  
     - picture (url)  
 
+### Get funnel progress  
+GET /users/progress.json  
+_http://localhost:3000/users/progress.json_  
+Gets the funnel progress numbers for the actual user's contact list activity  
+
+**Result data structure:**  
+- to_invite (integer)
+- contacted (integer)
+- to_close (integer)
+- to_register (integer)
+- registered (integer)
+
 
 ### Password recovery  
 POST /users/password.json  
