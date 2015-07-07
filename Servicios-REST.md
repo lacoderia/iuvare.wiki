@@ -496,6 +496,7 @@ Gets test results for user and test_code
     - name (string)  
     - test_type (string)  
     - code (string)
+    - instructions (text)  
     - test_scores  (test_score object array)
         - id (integer)  
         - user_id (integer)
