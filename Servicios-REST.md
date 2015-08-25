@@ -199,8 +199,12 @@ GET /events/current.json
 _http://localhost:3000/events/current.json_  
 Gets the current's month event, nil if there's no event for this month  
 
+UPDATE: it can receive event_type param. If not specified, default is 'seminar'.   
+ 
+    EVENT_TYPES = ['seminar', 'convention']  
+
 **Result data structure:**  
-- event object
+- event object array
     - title (string)  
     - date (datetime)  
     - description (string)  
