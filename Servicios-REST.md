@@ -638,3 +638,20 @@ Updates a goal. It will only update the parameters sent.
 GET /offices/ordered_by_name.json  
 http://localhost:3000/offices/ordered_by_name.json  
 Obtains all the offices ordered by name.  
+
+
+# Historic Assets  
+GET /historic_assets/by_type.json  
+_http://localhost:3000/historic_assets/by_type.json?historic_asset_type=[historic_asset_type]_  
+Gets historic assets by type, nil if there are no assets of that type  
+
+**Parameters:**  
+- historic_asset_type
+
+    HISTORIC_ASSET_TYPES = ['audio', 'book']  
+
+**Result data structure:**  
+- historic asset array
+    - id (integer)  
+    - description (text)  
+    - historic_asset_type (string)   
