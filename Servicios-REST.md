@@ -464,7 +464,7 @@ _http://localhost:3000/tests/grade_test.json_
 Grade test answers  
 
 **Parameters:**
-- user_id (integer, required)  
+- user_id (integer, optional - required for all except 'percentage' test_type)  
 - test_code (string, required)  
 - answers (answer object array, required)
     - id (integer, required)  
